@@ -10,7 +10,7 @@
 
 <!-- BLOG-POST-LIST:START -->
 - [Auto-unseal d&#39;OpenBao avec le KMS d&#39;OVHcloud](https://une-tasse-de.cafe/expresso/openbao-unseal-ovh-kms/)
-- [Sous le capot de Bluesky : l&#39;ATProto&rpar;](https://une-tasse-de.cafe/blog/atproto-pds/)
+- [Sous le capot de Bluesky : l&#39;ATProto](https://une-tasse-de.cafe/blog/atproto-pds/)
 - [OVHcloud Secret Manager + External Secrets Operator : gérer ses secrets Kubernetes](https://une-tasse-de.cafe/expresso/ovh-secret-manager-eso/)
 - [Karpenter + Cluster API](https://une-tasse-de.cafe/blog/karpenter-capi-ovh/)
 - [Mise + Krew : vos plugins kubectl en mode déclaratif](https://une-tasse-de.cafe/expresso/mise-krew/)
